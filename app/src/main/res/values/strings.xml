@@ -1,3 +1,19 @@
 <resources>
     <string name="app_name">cleanArquitecture</string>
+    <string name="lottery">Sorteo</string>
+    <string name="raffle">Sortear</string>
+    <string name="bookTitle">Título del libro</string>
+    <string name="add">Añadir</string>
+    <string name="list">Lista</string>
+    <string name="addBooksStarted">Añade libros para empezar</string>
+    <string name="delete">Borrar</string>
+    <string name="book_giveaway">Sorteo de libros</string>
+    <string name="txt_list_books">Lista de libros</string>
+    <string name="add_book">Añadir</string>
+    <string name="txt_titlt_book">Título del libro</string>
+    <string name="txt_raffle">Sortear</string>
+    <string name="txt_back">Volver</string>
+    <string name="txt_book_winner">El libro ganador es:</string>
+    <string name="txt_delete_book">Borrar libro</string>
+    <string name="txt_not_book">Aún no has añadido ningún libro</string>
 </resources>
